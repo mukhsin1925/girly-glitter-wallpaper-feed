@@ -1,0 +1,88 @@
+{
+  "categories": [
+    {
+      "id": "pink_glitter",
+      "name": "Pink Glitter",
+      "description": "Wallpaper glitter pink manis dan girly",
+      "coverResId": null
+    },
+    {
+      "id": "butterfly",
+      "name": "Butterfly",
+      "description": "Wallpaper kupu-kupu aesthetic dan elegan",
+      "coverResId": null
+    },
+    {
+      "id": "cute_kawaii",
+      "name": "Cute Kawaii",
+      "description": "Wallpaper lucu dengan nuansa kawaii",
+      "coverResId": null
+    }
+  ],
+  "wallpapers": [
+    {
+      "id": "pink_1",
+      "title": "Pink Glitter Heart",
+      "categoryId": "pink_glitter",
+      "imageResId": null,
+      "thumbnailUrl": "https://example.com/thumbs/pink_1.jpg",
+      "fullImageUrl": "https://example.com/full/pink_1.jpg",
+      "sourcePlatform": "pinterest",
+      "sourceUrl": "https://www.pinterest.com/pin/example1",
+      "width": 1080,
+      "height": 1920,
+      "tags": ["pink", "glitter", "girly"],
+      "isPremium": false,
+      "isFeatured": true,
+      "isNew": true
+    },
+    {
+      "id": "pink_2",
+      "title": "Pink Sparkle Butterfly",
+      "categoryId": "pink_glitter",
+      "imageResId": null,
+      "thumbnailUrl": "https://example.com/thumbs/pink_2.jpg",
+      "fullImageUrl": "https://example.com/full/pink_2.jpg",
+      "sourcePlatform": "pixabay",
+      "sourceUrl": "https://pixabay.com/example2",
+      "width": 1440,
+      "height": 2560,
+      "tags": ["pink", "butterfly", "sparkle"],
+      "isPremium": false,
+      "isFeatured": false,
+      "isNew": true
+    },
+    {
+      "id": "butterfly_1",
+      "title": "Butterfly Dream Pink",
+      "categoryId": "butterfly",
+      "imageResId": null,
+      "thumbnailUrl": "https://example.com/thumbs/butterfly_1.jpg",
+      "fullImageUrl": "https://example.com/full/butterfly_1.jpg",
+      "sourcePlatform": "pinterest",
+      "sourceUrl": "https://www.pinterest.com/pin/example3",
+      "width": 1080,
+      "height": 1920,
+      "tags": ["butterfly", "pink", "girly"],
+      "isPremium": true,
+      "isFeatured": true,
+      "isNew": false
+    },
+    {
+      "id": "kawaii_1",
+      "title": "Cute Kawaii Bunny",
+      "categoryId": "cute_kawaii",
+      "imageResId": null,
+      "thumbnailUrl": "https://example.com/thumbs/kawaii_1.jpg",
+      "fullImageUrl": "https://example.com/full/kawaii_1.jpg",
+      "sourcePlatform": "pexels",
+      "sourceUrl": "https://www.pexels.com/example4",
+      "width": 1080,
+      "height": 1920,
+      "tags": ["kawaii", "cute", "bunny"],
+      "isPremium": false,
+      "isFeatured": false,
+      "isNew": true
+    }
+  ]
+}
